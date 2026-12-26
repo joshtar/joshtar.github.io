@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sunosu プライバシーポリシー</title>
+<title>Sunosu プライバシーポリシー / Privacy Policy</title>
 <style>
   :root { color-scheme: light; }
   * { box-sizing: border-box; }
@@ -51,17 +51,22 @@
     tbody th { width: auto; }
   }
   footer { margin-top: 3em; padding-top: 1em; border-top: 1px solid #DCDCD6; font-size: 0.85em; color: #5E5E5A; }
+  .lang { display: flex; gap: 1.5em; margin-bottom: 1.5em; }
+  .lang a { padding: 0.5em 0; color: #3E6656; }
+  article { margin-top: 4em; padding-top: 2.5em; border-top: 2px solid #C9C9C2; font-family: -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", Arial, sans-serif; line-height: 1.65; }
 </style>
 </head>
 <body>
 <main>
+<nav class="lang" aria-label="Language"><a href="#ja" lang="ja">日本語</a><a href="#en" lang="en">English</a></nav>
+<div id="ja">
 <header>
   <p class="app">Sunosu</p>
   <h1>Sunosu プライバシーポリシー</h1>
   <dl class="meta">
     <dt>運営者</dt><dd>Joshtar</dd>
     <dt>連絡先</dt><dd><a href="mailto:sprt4apps+sunosu@gmail.com">sprt4apps+sunosu@gmail.com</a></dd>
-    <dt>施行日</dt><dd>2026年12月26日</dd>
+    <dt>施行日</dt><dd>2026年12月27日</dd>
   </dl>
 </header>
 
@@ -73,13 +78,14 @@
 <ul>
   <li>本アプリは、インターネットに接続する許可（INTERNET）を持っていません。アプリが自分で外へ通信することはできません</li>
   <li>クラッシュ報告、利用状況の計測、広告、自動更新の仕組みは入れていません</li>
-  <li>あなたが送ったメールのほかに、運営者のもとに利用者の情報は届きません。そのため、運営者が情報を開示、訂正、削除することもできません（運営者の手元に情報がないためです）</li>
+  <li>あなたが送ったメールのほかに、運営者のもとに利用者の情報は届きません。そのため、それ以外の情報を、運営者が開示、訂正、削除することはできません（手元に情報がないためです）。送ったメールについては、8章の連絡先へご連絡ください</li>
 </ul>
 </section>
 
 <section id="s2">
 <h2>2. 日記の保存先（あなたが選んだフォルダ）</h2>
-<p>日記は、利用者が選んだフォルダの中に、ふつうのファイル（Markdown 形式の .md ファイル）として保存されます。日記を消したときに移す先（<code>trash/</code> フォルダ）も、同じフォルダの中です。アプリの状態を記録する小さなファイル（<code>data/</code> フォルダの中）も、同じフォルダに保存されます。このファイルには、日記を書いた日の一覧（日付だけ）が入ります。本文は入りません。木の育ちや動物は、この日の一覧から計算して出すので、別には記録しません。お気に入りの印も、同じ <code>data/</code> フォルダの中の別のファイル（<code>favorites.json</code>）に、日記のファイルの名前と、お気に入りに入れたか・外したかと、その時刻だけを保存します。本文は入りません。いまのバージョンでは、そのほかの設定を、フォルダには保存しません。</p>
+<p>日記は、利用者が選んだフォルダの中に、ふつうのファイル（Markdown 形式の .md ファイル）として保存されます。日記を消したときに移す先（<code>trash/</code> フォルダ）も、同じフォルダの中です。書きかけで日記を保存し直したときは、元の文の写しも、ここに残ることがあります。アプリの状態を記録する小さなファイル（<code>data/</code> フォルダの中）も、同じフォルダに保存されます。このファイルには、日記を書いた日の一覧（日付だけ）が入ります。本文は入りません。木の育ちや動物は、この日の一覧から計算して出すので、別には記録しません。お気に入りの印も、同じ <code>data/</code> フォルダの中の別のファイル（<code>favorites.json</code>）に、日記のファイルの名前と、お気に入りに入れたか・外したかと、その時刻だけを保存します。本文は入りません。いまのバージョンでは、そのほかの設定を、フォルダには保存しません。</p>
+<p><code>data/</code> の中の小さなファイルが壊れたときや、まとめ直したときは、前のファイルも <code>data/</code> の中に残ることがあります。</p>
 <p>日記にそえた写真は、同じフォルダの直下の <code>photos/</code> フォルダに、JPEG のファイルとして保存されます。日記を「ゴミ箱へ移す」ときも、写真は <code>photos/</code> に残ります。アプリは、<code>photos/</code> の中の写真を、移さず、消さず、名前も変えません。</p>
 <p>書くときに選んだ気分（「おだやか」などの言葉から1つ。選ばなくてもかまいません）は、その日記のファイルの頭に1行で書かれます。ほかのアプリでも読めます。</p>
 <ul>
@@ -107,7 +113,8 @@
     <tr><th scope="row">気分の言葉の設定</th><td>書くときに出す気分の言葉のうち、選んだ言葉の名前だけ。日記の中身は入りません</td></tr>
     <tr><th scope="row">見た目の設定</th><td>選んだ色と並べ方の名前だけ。日記の中身は入りません</td></tr>
     <tr><th scope="row">検索の控え</th><td>検索のための、日記の文とタグと気分の写し。アプリ専用の領域に置き、ほかのアプリからは読めません。消えても、フォルダから作り直せます（設定の画面の「検索の控えを作り直す」）</td></tr>
-    <tr><th scope="row">鍵の設定</th><td>鍵の方式（パスコード＋生体認証、または鍵なし）。パスコードは、そのままでなく、変換した値（ハッシュ）で保管します</td></tr>
+    <tr><th scope="row">止まった記録</th><td>アプリが急に止まった時刻と、エラーの種類、短いエラーの文、コードの中の場所（最新5件）。日記の本文は入れない作りです。自動では送りません。あなたが設定の画面から写して、メールに貼って送ったときだけ届きます（写した文には、機種名と Android のバージョンも入ります）</td></tr>
+    <tr><th scope="row">鍵の設定</th><td>鍵の方式（パスコードだけ、パスコード＋生体認証、または鍵なし）。パスコードは、そのままでなく、変換した値（ハッシュ）で保管します</td></tr>
   </tbody>
 </table>
 </section>
@@ -139,7 +146,7 @@
     </ul>
   </li>
   <li>入力欄では、キーボードが入力を学習しないように求めます。効くかどうかはキーボードによります</li>
-  <li>パスコードを忘れたときは、アプリを入れ直すと鍵を外せます。保存した日記は消えません（フォルダを選び直します）。まだ保存していない書きかけは消えます</li>
+  <li>パスコードを忘れたときは、アプリを入れ直すと鍵を外せます。保存した日記は消えません（フォルダを選び直します）。まだ保存していない書きかけは、付けた写真も含めて消えます</li>
 </ul>
 </section>
 
@@ -150,7 +157,7 @@
 
 <section id="s6">
 <h2>6. 子どもの利用</h2>
-<p>本アプリは、子どもを対象にしていません。また、運営者は、年齢を含め、利用者の情報を集めていません。</p>
+<p>本アプリは、子どもを対象にしていません。また、運営者は、あなたが送ったメール（8章）のほかに、年齢を含め、利用者の情報を集めていません。</p>
 </section>
 
 <section id="s7">
@@ -165,7 +172,107 @@
 <p>お問い合わせのメールは、返信とアプリの改善のためにだけ使います。</p>
 </section>
 
-<footer>Sunosu プライバシーポリシー　施行日：2026年12月26日</footer>
+<footer>Sunosu プライバシーポリシー　施行日：2026年12月27日</footer>
+</div>
+<article id="en" lang="en">
+<header>
+  <p class="app">Sunosu</p>
+  <h1>Sunosu Privacy Policy</h1>
+  <dl class="meta">
+    <dt>Operator</dt><dd>Joshtar (“the operator”, “we”, or “us”)</dd>
+    <dt>Contact</dt><dd><a href="mailto:sprt4apps+sunosu@gmail.com">sprt4apps+sunosu@gmail.com</a></dd>
+    <dt>Effective date</dt><dd>27 December 2026</dd>
+  </dl>
+</header>
+<p>Sunosu (“the app”) is an Android app for keeping a diary. A diary can be deeply personal, so the app is built so that the operator never holds your entries and the app never sends them anywhere. This page explains how that works in detail.</p>
+<p>This English text is a translation of the Japanese policy. If the two differ, the Japanese version applies.</p>
+<section id="en-s1">
+<h2>1. Information we do not collect or send</h2>
+<p>The operator does not collect your diary entries, their dates, the number of entries, device information, or usage information, and does not run any servers. The one exception is when you email us feedback: we then receive what is in that email, including the app version and Android version added below the message (see section 8).</p>
+<ul>
+  <li>The app does not have permission to access the internet (INTERNET), so it cannot send or receive data over the network by itself.</li>
+  <li>The app contains no crash reporting, analytics, advertising, or self-updating component.</li>
+  <li>Apart from emails you send, no user information reaches the operator. As a result, we cannot disclose, correct, or delete any other information about you, because we do not have it. For emails you have sent us, please contact us at the address in section 8.</li>
+</ul>
+</section>
+<section id="en-s2">
+<h2>2. Where your diary is saved (a folder you choose)</h2>
+<p>Entries are saved as ordinary files (Markdown <code>.md</code> files) in a folder you choose. When you delete an entry, it is moved to Trash, which is the <code>trash/</code> folder inside that same folder. When you update an entry with a draft, a copy of the previous text may also be kept there. A small file recording the app’s state is kept in the <code>data/</code> folder there. It holds the list of days you wrote on (dates only), not the text of your entries. The growth of your tree and the animals are worked out from that list of days and are not recorded separately in the folder. Favourites are stored in another file in <code>data/</code> (<code>favorites.json</code>), which holds only entry file names, whether each was added or removed, and when. It does not hold the text of your entries. If these small files are damaged or need to be combined, earlier versions of them may also be kept inside <code>data/</code>. In the current version, no other settings are saved in the folder.</p>
+<p>Photos you attach are saved as JPEG files in the <code>photos/</code> folder directly inside the same folder. When you move an entry to Trash, its photo stays in <code>photos/</code>. The app never moves, deletes, or renames the photos in <code>photos/</code>.</p>
+<p>If you choose a mood when you write (one word from a list; this is optional), it is written as one line at the top of that entry’s file. Other apps can read it.</p>
+<ul>
+  <li>Your files can be read by other apps, such as a file manager app.</li>
+  <li>You can choose a different folder in Settings. Your entries in the previous folder are not deleted. They stay there, and you can read them again by choosing that folder again. When you switch, the app gives up its permission to use the previous folder and does nothing to the files in it.</li>
+  <li>If you choose a folder on your device, your diary does not leave your device.</li>
+  <li><strong>If you choose a folder synced with a cloud service such as Google Drive, your diary is stored by that service’s provider.</strong> The provider’s app does the syncing, not Sunosu. How your data is handled there is governed by the provider’s terms and privacy policy.</li>
+  <li>With a synced folder, entries written offline are uploaded when the provider’s app is next online. If you remove the provider’s app before then, those entries may be lost.</li>
+  <li>The folder picker is part of Android (the Storage Access Framework). The app can only see the folder you choose.</li>
+</ul>
+</section>
+<section id="en-s3">
+<h2>3. What is kept on your device</h2>
+<p>The app keeps the following on your device in order to work. None of it is sent to the operator. It is also excluded from automatic backup and from device-to-device transfer (Android 12 and later). Uninstalling the app removes it.</p>
+<table>
+  <thead><tr><th scope="col">Item</th><th scope="col">Contents</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Folder location</th><td>The location of the folder you chose and the permission to use it</td></tr>
+    <tr><th scope="row">List cache</th><td>File names and sizes of your entries, the list of days you wrote on, a note of the last tree growth and animals announced to you (<code>treeSeen</code>, so you are not told twice), how long the list took to load, and similar. <strong>It does not contain the text of your entries.</strong> If lost, it can be rebuilt from the folder (the list of days is also in the state file there)</td></tr>
+    <tr><th scope="row">Confirmed days</th><td>A copy of the list of days you wrote on (dates only), so that your tree does not shrink if the date changes while you are offline. It does not contain the text of your entries</td></tr>
+    <tr><th scope="row">Draft</th><td>One entry that has not been saved yet, the mood chosen for it, and one attached photo (reduced in size, with location and other metadata removed; a photo you have just taken is also kept briefly until it has been reduced). It is removed once the entry is saved. It is kept in the app’s private storage, which other apps cannot read</td></tr>
+    <tr><th scope="row">Photo locations</th><td>Photo file names and where they are in the folder. It does not contain the photos themselves. If lost, it can be rebuilt from the folder</td></tr>
+    <tr><th scope="row">Favourites copy</th><td>File names of entries, whether each was added to or removed from favourites, and when. It does not contain the text of your entries. Favourites not yet written to the folder (for example, those marked offline) exist only here until they are written. If lost, those already written can be rebuilt from the folder</td></tr>
+    <tr><th scope="row">Mood word settings</th><td>Only the names of the mood words you chose to show when writing. It does not contain your entries</td></tr>
+    <tr><th scope="row">Appearance settings</th><td>Only the names of the colour theme and layout you chose. It does not contain your entries</td></tr>
+    <tr><th scope="row">Search index</th><td>A copy of your entries’ text, tags, and moods, used for search. It is kept in the app’s private storage, which other apps cannot read. If lost, it can be rebuilt from the folder (“Rebuild search index” in Settings)</td></tr>
+    <tr><th scope="row">Crash notes</th><td>When the app stopped suddenly, with the error type, a short error message, and where in the code it happened (latest five). They are designed not to include the text of your entries. They are never sent automatically. We receive them only if you copy them from Settings into an email yourself (the copied text also includes your device model and Android version)</td></tr>
+    <tr><th scope="row">Lock settings</th><td>The type of lock (passcode, with or without biometrics, or no lock). Your passcode is stored only as a converted value (a hash), not as you typed it</td></tr>
+  </tbody>
+</table>
+</section>
+<section id="en-s4">
+<h2>4. Permissions and why they are used</h2>
+<p>The released app uses these permissions:</p>
+<table>
+  <thead><tr><th scope="col">Permission</th><th scope="col">Reason</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Biometrics (USE_BIOMETRIC, USE_FINGERPRINT)</th><td>To let you open the app with your fingerprint or face if you turn on biometric unlock. Android manages your fingerprint and face data. The app never receives it, only whether the check succeeded</td></tr>
+    <tr><th scope="row">Network state (ACCESS_NETWORK_STATE)</th><td>Only to check whether your device is online, so that the app does not mislead you when a cloud-synced folder looks empty while you are offline. Nothing is sent. This is separate from the internet permission (INTERNET), which the app does not have</td></tr>
+  </tbody>
+</table>
+<p>The app does not request permission for location, contacts, camera, microphone, photos, access to all files, or the advertising ID.</p>
+<p>When you add a photo, the app receives only the one photo you pick in Android’s photo picker. When you take a photo, your device’s camera app opens. Neither needs photo or camera permission. The app reduces the photo’s size, removes location and other metadata, and saves it to <code>photos</code> in your folder. Some camera apps may also keep their own copy of the photo.</p>
+</section>
+<section id="en-s5">
+<h2>5. What the lock protects</h2>
+<p>The lock is a check when the app’s screen is opened. It protects <strong>the app’s screens only</strong>.</p>
+<ul>
+  <li>Your entries are ordinary files in your folder. Other apps, such as a file manager app, can read them. The files are not encrypted.</li>
+  <li>Biometric unlock uses the fingerprints and faces registered on your device. If a family member’s fingerprint is registered, they can open the app too.</li>
+  <li><strong>Screen protection:</strong> In the released app, screenshots and screen recording are blocked (Android’s FLAG_SECURE). When you open the recent apps list from the home screen or another app, Sunosu appears there as a plain white or black card and its contents are not visible (this is standard Android protection).<ul><li>There are limits. If you swipe to the recent apps list directly from Sunosu, the small preview shows what was on the screen. (We allow this because you are the one opening the list.) Screen protection also cannot stop screen mirroring to another display, or someone looking over your shoulder.</li><li>Screen protection does not send your entries anywhere. The current version has no setting to turn it on or off.</li></ul></li>
+  <li>In text fields, the app asks your keyboard not to learn from what you type. Whether this works depends on the keyboard.</li>
+  <li>If you forget your passcode, you’ll need to uninstall the app and install it again, which removes the lock. Any unsaved draft and its photo will be lost. Saved entries are not deleted (you choose the same folder again).</li>
+</ul>
+</section>
+<section id="en-s5-2">
+<h2>5-2. The tree and animals</h2>
+<p>As the number of days you have written on grows, a tree grows in the app and animals visit. This is worked out only on your device, using only the list of days you wrote on (dates only). The text of your entries is not read for this. There are no rankings, comparisons with other people, or sharing features. The tree does not wither if you take a break.</p>
+</section>
+<section id="en-s6">
+<h2>6. Children</h2>
+<p>The app is not directed at children. Apart from emails you send us (section 8), the operator does not collect any user information, including age.</p>
+</section>
+<section id="en-s7">
+<h2>7. Changes to this policy</h2>
+<p>We may revise this policy, for example when the app’s features change. When we do, we will update this page and its effective date. If we ever add network communication or data collection to the app, we will update this page and the store description beforehand.</p>
+</section>
+<section id="en-s8">
+<h2>8. Contact</h2>
+<p><a href="mailto:sprt4apps+sunosu@gmail.com">sprt4apps+sunosu@gmail.com</a></p>
+<p>When you tap “Send feedback” in the app, your email app opens with the Sunosu and Android versions added below the message. You can delete them before sending. The operator receives only the contents of the email you send and your email address.</p>
+<p>We use these emails only to reply to you and to improve the app.</p>
+</section>
+</article>
+<footer lang="en">Sunosu Privacy Policy. Effective 27 December 2026</footer>
 </main>
 </body>
 </html>
