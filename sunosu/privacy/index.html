@@ -114,6 +114,7 @@
     <tr><th scope="row">気分の言葉の設定</th><td>書くときに出す気分の言葉のうち、選んだ言葉の名前だけ。日記の中身は入りません</td></tr>
     <tr><th scope="row">見た目の設定</th><td>選んだ色と並べ方の名前だけ。日記の中身は入りません</td></tr>
     <tr><th scope="row">検索の控え</th><td>検索のための、日記の文とタグと気分の写し。アプリ専用の領域に置き、ほかのアプリからは読めません。消えても、フォルダから作り直せます（設定の画面の「検索の控えを作り直す」）</td></tr>
+    <tr><th scope="row">年齢の確認の控え</th><td>最後に問い合わせた時刻、確認が済んだ時刻と、その結果（必要ない・必要・済み・Play での確認が必要・失敗とその理由や番号）。年齢は入りません</td></tr>
     <tr><th scope="row">止まった記録</th><td>アプリが急に止まった時刻と、エラーの種類、短いエラーの文、コードの中の場所（最新5件）。日記の本文は入れない作りです。自動では送りません。あなたが設定の画面から写して、メールに貼って送ったときだけ届きます（写した文には、機種名と Android のバージョンも入ります）</td></tr>
     <tr><th scope="row">鍵の設定</th><td>鍵の方式（パスコードだけ、パスコード＋生体認証、または鍵なし）。パスコードは、そのままでなく、変換した値（ハッシュ）で保管します</td></tr>
   </tbody>
@@ -158,7 +159,14 @@
 
 <section id="s6">
 <h2>6. 子どもの利用</h2>
-<p>本アプリは、子どもを対象にしていません。また、運営者は、あなたが送ったメール（8章）のほかに、年齢を含め、利用者の情報を集めていません。</p>
+<p>本アプリは、子どもを対象にしていません。また、あなたが送ったメール（8章）のほかに、運営者が、年齢を含め、利用者の情報を集めることはありません。</p>
+</section>
+
+<section id="s6-2">
+<h2>6-2. 年齢の確認</h2>
+<p>アプリは、お住まいの地域の法律で年齢の確認が必要かどうかを、端末の Google Play に問い合わせます。このとき渡すのは、どのアプリからの問い合わせかなどで、日記の内容は渡しません。</p>
+<p>必要な地域の場合だけ、Google Play から、年齢の範囲と、それに付く情報（年齢の確かめ方の区分など）を受け取ります。確認にだけ使い、保存も、運営者への送信もしません。</p>
+<p>年齢の確認そのものは Google が行います。身分証などは、本アプリにも運営者にも届きません。</p>
 </section>
 
 <section id="s7">
@@ -226,6 +234,7 @@
     <tr><th scope="row">Mood word settings</th><td>Only the names of the mood words you chose to show when writing. It does not contain your entries</td></tr>
     <tr><th scope="row">Appearance settings</th><td>Only the names of the colour theme and layout you chose. It does not contain your entries</td></tr>
     <tr><th scope="row">Search index</th><td>A copy of your entries’ text, tags, and moods, used for search. It is kept in the app’s private storage, which other apps cannot read. If lost, it can be rebuilt from the folder (“Rebuild search index” in Settings)</td></tr>
+    <tr><th scope="row">Age check record</th><td>When the app last asked, when the check was completed, and the outcome (not required, required, done, verification needed in Google Play, or failed, with the reason and error code). It does not contain your age</td></tr>
     <tr><th scope="row">Crash notes</th><td>When the app stopped suddenly, with the error type, a short error message, and where in the code it happened (latest five). They are designed not to include the text of your entries. They are never sent automatically. We receive them only if you copy them from Settings into an email yourself (the copied text also includes your device model and Android version)</td></tr>
     <tr><th scope="row">Lock settings</th><td>The type of lock (passcode, with or without biometrics, or no lock). Your passcode is stored only as a converted value (a hash), not as you typed it</td></tr>
   </tbody>
@@ -261,7 +270,13 @@
 </section>
 <section id="en-s6">
 <h2>6. Children</h2>
-<p>The app is not directed at children. Apart from emails you send us (section 8), the operator does not collect any user information, including age.</p>
+<p>The app is not directed at children. Apart from emails you send us (section 8), we do not collect any information about you, including your age.</p>
+</section>
+<section id="en-s6-2">
+<h2>6-2. Age check</h2>
+<p>The app asks Google Play on your device whether the law in your region requires an age check. This tells Google Play things like which app is asking, but nothing from your diary.</p>
+<p>Only where a check is required, the app receives your age range and related details (such as how your age was determined) from Google Play. It uses them only for that check, and never stores them or sends them to us.</p>
+<p>Google handles the age check itself. Neither the app nor we receive your ID or other documents.</p>
 </section>
 <section id="en-s7">
 <h2>7. Changes to this policy</h2>
